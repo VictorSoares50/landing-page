@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="main.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fjalla+One&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+    <title>Playstation Market</title>
+</head>
+<body>
+    <header class="navbar navbar-expand-lg sticky-top p-3" id="cabecalho">
+        <div class="container">
+            <h1 class="navbar-brand m-0">Playstation Market</h1>
+            <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#menu-navegacao">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <nav class="navbar-collapse collapse justify-content-end" id="menu-navegacao">
+                <ul class="nav nav-pills d-block d-md-flex">
+                    <li class="nav-item">
+                        <a href="#loja" class="nav-link">sobre a loja</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#servicos" class="nav-link">serviços</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#produtos" class="nav-link">produtos</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#login" class="nav-link">login</a>
+                    </li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+    <div data-bs-spy="scroll" data-bs-target="cabecalho" data-bs-smooth-scroll="true">
+            <div class="carousel slide" data-bs-ride="carousel" id="carousel">
+                <div class="carousel-inner">
+                    <div class="carousel-item active" data-bs-interval="4000">
+                        <img src="./imagens/terror.jpg" alt="imagem do jogo Little Nightmares">
+                    </div>
+                    <div class="carousel-item" data-bs-interval="4000">
+                        <img src="./imagens/god-of-war-4-kratos-02.jpg" alt="imagem do kratos">
+                    </div>
+                    <div class="carousel-item" data-bs-interval="4000">
+                        <img src="./imagens/stray-ps5-ps4.webp" alt="imagem do jogo Stray">
+                    </div>
+                </div>
+                <button type="button" class="carousel-control-prev" data-bs-target="#carousel" data-bs-slide="prev">
+                    <span class="carousel-control-prev-icon"></span>
+                </button>
+                <button type="button" class="carousel-control-next" data-bs-target="#carousel" data-bs-slide="next">
+                    <span class="carousel-control-next-icon"></span>
+                </button>
+                <div class="carousel-indicators">
+                <button type="button" data-bs-target="#carousel" class="active" data-bs-slide-to="0"></button>
+                <button type="button" data-bs-target="#carousel" data-bs-slide-to="1"></button>
+                <button type="button" data-bs-target="#carousel" data-bs-slide-to="2"></button>
+                </div>
+            </div>
+            <section id="loja">
+            <div class="container pt-5 pb-5">
+                <div class="row">
+                    <h2 class="text-center">sobre <span class="text-color">a loja</span></h2>
+                </div>
+                <div class="row">
+                    <div class="col-md-5">
+                        <img src="./imagens/loja-ps.jpg" class="rounded d-block w-100" alt="interior da loja">
+                    </div>
+                    <div class="col-md-7">
+                        <h3>
+                            A Playstation Market é uma loja virtual dedicada especificamente em fornecer jogos disponíveis para plataforma playstation. Nosso acervo de produtos tem como objetivo oferecer os mais variados gêneros do mercado de games, disponibilizando desde exclusivos até indies recém-chegados a plataforma
+                        </h3>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section id="servicos">
+            <div class="container pt-5 pb-5">
+                <div class="row">
+                    <h2 class="text-center">
+                        <span class="text-color">serviços</span>
+                    </h2>
+                </div>
+                <div class="row">
+                    <div class="col-md-4">
+                        <img src="./imagens/venda.avif" class="rounded d-block w-100" alt="ilustração do jogo God Of War">
+                        <h3 class="text-color text-center mt-3 mb-3">jogos</h3>
+                        <p>
+                            Lorem ipsum dolor sit amet consectetur adipisicing elit. Magni velit qui iusto enim porro soluta beatae eos. Voluptatum illo vitae laudantium dicta porro odio ullam ut, maiores pariatur, dolorum laborum.
+                        </p>
+                    </div>
+                    <div class="col-md-4">
+                        <img src="./imagens/console.webp" class="rounded d-block w-100" alt="imagens de consoles playstation">
+                        <h3 class="text-color text-center mt-3 mb-3">consoles</h3>
+                        <p>
+                            Lorem ipsum dolor sit amet consectetur adipisicing elit. Magni velit qui iusto enim porro soluta beatae eos. Voluptatum illo vitae laudantium dicta porro odio ullam ut, maiores pariatur, dolorum laborum.
+                        </p>
+                    </div>
+                    <div class="col-md-4">
+                        <img src="./imagens/assinatura.webp" class="rounded d-block w-100" alt="logo da assinatura playstation plus">
+                        <h3 class="text-color text-center mt-3 mb-3">assinaturas</h3>
+                        <p>
+                            Lorem ipsum dolor sit amet consectetur adipisicing elit. Magni velit qui iusto enim porro soluta beatae eos. Voluptatum illo vitae laudantium dicta porro odio ullam ut, maiores pariatur, dolorum laborum.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section id="produtos" class="pt-5 pb-5">
+            <div class="container">
+                <div class="row">
+                    <h2 class="text-center mb-5">produtos</h2>
+                </div>
+                <div class="row">
+                    <aside class="col-md-2">
+                        <nav class="nav nav-pills flex-column">
+                            <button type="button" data-bs-toggle="tab" data-bs-target="#jogos" class="fw-bold text-start nav-link active">jogos</button>
+                            <button type="button" data-bs-toggle="tab" data-bs-target="#consoles" class="fw-bold text-start nav-link">consoles</button>
+                            <button type="button" data-bs-toggle="tab" data-bs-target="#assinaturas" class="fw-bold text-start nav-link">assinaturas</button>
+                        </nav>
+                    </aside>
+                    <div class="col-md-10">
+                        <div class="tab-content">
+                            <div class="tab-pane active" id="jogos">
+                                <div class="row">
+                                    <div class="col-md-3">
+                                        <img class="rounded d-block w-100 mb-3" src="./imagens/capa-battlefield.webp" alt="capa do jogo Battlefield">
+                                        <h5>Battlefield standart edition</h5>
+                                        <strong>R$: 350,00</strong>
+                                        <button type="button" class="form-control mt-3 mb-3">comprar</button>
+                                    </div>
+                                    <div class="col-md-3">
+                                        <img class="rounded d-block w-100 mb-3" src="./imagens/capa-gtav.webp" alt="capa do jogo GTA 5">
+                                        <h5>Grand Theft Auto standart edition</h5>
+                                        <strong>R$: 270,00</strong>
+                                        <button type="button" class="form-control mt-3 mb-3">comprar</button>
+                                    </div>
+                                    <div class="col-md-3">
+                                        <img class="rounded d-block w-100 mb-3" src="./imagens/capa-horizon.webp" alt="capa do jogo Horizon">
+                                        <h5>Horizon Zero Dawn standart edition</h5>
+                                        <strong>R$: 320,00</strong>
+                                        <button type="button" class="form-control mt-3 mb-3">comprar</button>
+                                    </div>
+                                    <div class="col-md-3">
+                                        <img class="rounded d-block w-100 mb-3" src="./imagens/capa-spiderman.webp" alt="capa do jogo spiderman 2">
+                                        <h5>Spider-man 2 standart edition</h5>
+                                        <strong>R$: 350,00</strong>
+                                        <button type="button" class="form-control mt-3 mb-3">comprar</button>
+                                    </div>
+                                    <div class="col-md-3">
+                                        <img class="rounded d-block w-100 mb-3" src="./imagens/capa-street-fighter.webp" alt="capa do jogo street fighter 6">
+                                        <h5>Street Fighter 6 standart edition</h5>
+                                        <strong>R$: 360,00</strong>
+                                        <button type="button" class="form-control mt-3 mb-3">comprar</button>
+                                    </div>
+                                    <div class="col-md-3">
+                                        <img class="rounded d-block w-100 mb-3" src="./imagens/capa-the-last-of-us.jpg" alt="capa do jogo The Last Of Us part 1">
+                                        <h5>The Last Of Us Part 1 standart edition</h5>
+                                        <strong>R$: 380,00</strong>
+                                        <button type="button" class="form-control mt-3 mb-3">comprar</button>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="tab-pane" id="consoles">
+                                <div class="row">
+                                    <div class="col-md-3">
+                                        <img class="rounded d-block w-100 mb-3" src="./imagens/playstation-5.webp" alt="imagem do playstation 5">
+                                        <h5>Playstation 5 com 2 controles</h5>
+                                        <strong>R$: 3.500,00</strong>
+                                        <button type="button" class="form-control mt-3 mb-3">comprar</button>
+                                    </div>
+                                    <div class="col-md-3">
+                                        <img class="rounded d-block w-100 mb-3" src="./imagens/playstation-4.webp" alt="imagem do playstation 4">
+                                        <h5>Playstation 4 com 1 controle</h5>
+                                        <strong>R$: 2.500,00</strong>
+                                        <button type="button" class="form-control mt-3 mb-3">comprar</button>
+                                    </div>
+                                    <div class="col-md-3">
+                                        <img class="rounded d-block w-100 mb-3" src="./imagens/playstation-3.jpg" alt="imagem do playstation 3">
+                                        <h5>playstation 3 com 1 controle</h5>
+                                        <strong>R$: 1.200,00</strong>
+                                        <button type="button" class="form-control mt-3 mb-3">comprar</button>
+                                    </div>
+                                    <div class="col-md-3">
+                                        <img class="rounded d-block w-100 mb-3" src="./imagens/playstaion-2.webp" alt="imagem do playstation 2">
+                                        <h5>Playstation 2 com 1 controle</h5>
+                                        <strong>R$: 899,00</strong>
+                                        <button type="button" class="form-control mt-3 mb-3">comprar</button>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="tab-pane" id="assinaturas">
+                                <div class="row">
+                                    <div class="col-md-3">
+                                        <img class="rounded d-block w-100 mb-3" src="./imagens/essencial.png" alt="imagem da assinatura playstation plus essencial">
+                                        <h5>Playstation plus essencial 3 meses</h5>
+                                        <strong>R$: 87,95</strong>
+                                        <button type="button" class="form-control mt-3 mb-3">comprar</button>
+                                    </div>
+                                    <div class="col-md-3">
+                                        <img class="rounded d-block w-100 mb-3" src="./imagens/extra.avif" alt="imagem da assinatura playstation plus extra">
+                                        <h5>Playstation plus extra 3 meses</h5>
+                                        <strong>R$: 186,90</strong>
+                                        <button type="button" class="form-control mt-3 mb-3">comprar</button>
+                                    </div>
+                                    <div class="col-md-3">
+                                        <img class="rounded d-block w-100 mb-3" src="./imagens/deluxe.jpeg" alt="imagem da assinatura playstation plus deluxe">
+                                        <h5>playstation plus deluxe 1 mês</h5>
+                                        <strong>R$: 67,95</strong>
+                                        <button type="button" class="form-control mt-3 mb-3">comprar</button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section id="login" class="pt-5 pb-5">
+        <div class="container">
+            <div class="row">
+                <h2 class="text-center">
+                    <span class="text-color">login</span>
+                </h2>
+            </div>
+            <div class="row">
+                <div class="col-md-7">
+                    <form>
+                    <div class="mb-3">
+                        <label for="nome">insira seu nome de usuário</label>
+                        <input type="text" id="nome" class="form-control" required>
+                    </div>
+                    <div class="mb-3">
+                        <label for="email">insira seu e-mail</label>
+                        <input type="email" id="email" class="form-control" required>
+                    </div>
+                    <div class="mb-3">
+                        <label for="senha">insira sua senha</label>
+                        <input type="password" id="senha" class="form-control" required>
+                    </div>
+                    <button type="submit" class="btn">entrar</button>
+                    </form>
+                </div>
+                <div class="col-md-5">
+                    <div class="row">
+                        <h4 class="text-color">siga nossas redes sociais</h4>
+                    </div>
+                    <div class="row">
+                        <ul class="social-links">
+                            <li class="fs-5">
+                                <a href="#">
+                                    <i class="bi bi-whatsapp text-color"></i>
+                                </a>
+                            </li>
+                            <li class="fs-5 ms-1 me-1">
+                                <a href="#">
+                                    <i class="bi bi-instagram text-color"></i>
+                                </a>
+                            </li>
+                            <li class="fs-5">
+                                <a href="#">
+                                    <i class="bi bi-facebook text-color"></i>
+                                </a>
+                            </li>
+                        </ul>
+                    </div>
+                    <div class="row mt-5">
+                        <h4 class="text-color">endereço</h4>
+                        <p>Rua teste n° 321, bairro Bootstrap - Canoinhas - SC</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+        </section>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+    
+</body>
+</html>
